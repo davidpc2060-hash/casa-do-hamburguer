@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- Configuração de caracteres -->
+    <meta charset="UTF-8">
+
+    <!-- Responsividade para celular -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título do site -->
+    <title>Casa do Hambúrguer</title>
+
+    <!-- Arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonte Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- CABEÇALHO -->
+    <!-- ========================= -->
+
+    <header>
+
+        <div class="logo">
+
+            <h1>🍔 Casa do Hambúrguer</h1>
+
+            <p>Sabor que junta, momentos que ficam.</p>
+
+        </div>
+
+        <button id="btnCarrinho">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            Carrinho
+
+            <span id="contadorCarrinho">0</span>
+
+        </button>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- BANNER -->
+    <!-- ========================= -->
+
+    <section class="banner">
+
+        <div class="banner-texto">
+
+            <h2>Os melhores hambúrgueres da cidade</h2>
+
+            <p>
+                Ingredientes selecionados,
+                carnes artesanais e sabor inesquecível.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CARDÁPIO -->
+    <!-- ========================= -->
+
+    <section class="cardapio">
+
+        <h2>Nosso Cardápio</h2>
+
+        <div class="produtos">
+
+            <!-- PRODUTO 1 -->
+
+            <div class="produto">
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+                    alt="X-Burguer">
+
+                <h3>X-Burguer</h3>
+
+                <p>
+                    Pão, hambúrguer artesanal,
+                    queijo e molho especial.
+                </p>
+
+                <span>R$ 18,00</span>
+
+                <button onclick="adicionarCarrinho('X-Burguer',18)">
+                    Adicionar
+                </button>
+
+            </div>
+
+            <!-- PRODUTO 2 -->
+
+            <div class="produto">
+
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349"
+                    alt="X-Salada">
+
+                <h3>X-Salada</h3>
+
+                <p>
+                    Hambúrguer artesanal,
+                    queijo, alface e tomate.
+                </p>
+
+                <span>R$ 22,00</span>
+
+                <button onclick="adicionarCarrinho('X-Salada',22)">
+                    Adicionar
+                </button>
+
+            </div>
+
+            <!-- PRODUTO 3 -->
+
+            <div class="produto">
+
+                <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add"
+                    alt="X-Bacon">
+
+                <h3>X-Bacon</h3>
+
+                <p>
+                    Hambúrguer artesanal,
+                    bacon crocante e queijo.
+                </p>
+
+                <span>R$ 28,00</span>
+
+                <button onclick="adicionarCarrinho('X-Bacon',28)">
+                    Adicionar
+                </button>
+
+            </div>
+
+            <!-- PRODUTO 4 -->
+
+            <div class="produto">
+
+                <img src="https://images.unsplash.com/photo-1586816001966-79b736744398"
+                    alt="X-Tudo">
+
+                <h3>X-Tudo</h3>
+
+                <p>
+                    Hambúrguer, bacon,
+                    queijo, ovo e salada.
+                </p>
+
+                <span>R$ 35,00</span>
+
+                <button onclick="adicionarCarrinho('X-Tudo',35)">
+                    Adicionar
+                </button>
+
+            </div>
+
+            <!-- PRODUTO 5 -->
+
+            <div class="produto">
+
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e"
+                    alt="Combo Família">
+
+                <h3>Combo Família</h3>
+
+                <p>
+                    4 hambúrgueres +
+                    4 refrigerantes.
+                </p>
+
+                <span>R$ 99,90</span>
+
+                <button onclick="adicionarCarrinho('Combo Família',99.90)">
+                    Adicionar
+                </button>
+
+            </div>
+
+            <!-- COCA -->
+
+            <div class="produto">
+
+                <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97"
+                    alt="Coca-Cola">
+
+                <h3>Coca-Cola Lata</h3>
+
+                <p>
+                    Refrigerante gelado.
+                </p>
+
+                <span>R$ 6,00</span>
+
+                <button onclick="adicionarCarrinho('Coca-Cola Lata',6)">
+                    Adicionar
+                </button>
+
+            </div>
+
+            <!-- GUARANÁ -->
+
+            <div class="produto">
+
+                <img src="https://images.unsplash.com/photo-1605548230624-8d2d0419c517"
+                    alt="Guaraná">
+
+                <h3>Guaraná</h3>
+
+                <p>
+                    Refrigerante gelado.
+                </p>
+
+                <span>R$ 5,00</span>
+
+                <button onclick="adicionarCarrinho('Guaraná',5)">
+                    Adicionar
+                </button>
+
+            </div>
+
+            <!-- ÁGUA -->
+
+            <div class="produto">
+
+                <img src="https://images.unsplash.com/photo-1564419320461-6870880221ad"
+                    alt="Água">
+
+                <h3>Água Mineral</h3>
+
+                <p>
+                    Água mineral 500ml.
+                </p>
+
+                <span>R$ 3,00</span>
+
+                <button onclick="adicionarCarrinho('Água Mineral',3)">
+                    Adicionar
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- MODAL CARRINHO -->
+    <!-- ========================= -->
+
+    <div class="modal" id="modalCarrinho">
+
+        <div class="modal-content">
+
+            <span id="fecharModal">&times;</span>
+
+            <h2>Seu Pedido</h2>
+
+            <div id="itensCarrinho">
+
+            </div>
+
+            <h3 id="totalPedido">
+                Total: R$ 0,00
+            </h3>
+
+        </div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- FORMULÁRIO -->
+    <!-- ========================= -->
+
+    <section class="pedido">
+
+        <h2>Finalizar Pedido</h2>
+
+        <form id="formPedido">
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome Completo"
+                required>
+
+            <input
+                type="tel"
+                id="telefone"
+                placeholder="Telefone"
+                required>
+
+            <input
+                type="text"
+                id="endereco"
+                placeholder="Endereço">
+
+            <input
+                type="text"
+                id="referencia"
+                placeholder="Ponto de Referência">
+
+            <!-- ENTREGA OU RETIRADA -->
+
+            <select id="tipoPedido">
+
+                <option value="retirada">
+                    Retirada no Local
+                </option>
+
+                <option value="entrega">
+                    Entrega (+ R$5,00)
+                </option>
+
+            </select>
+
+            <!-- PAGAMENTO -->
+
+            <select id="pagamento">
+
+                <option value="Pix">
+                    Pix
+                </option>
+
+                <option value="Cartão">
+                    Cartão
+                </option>
+
+                <option value="Espécie">
+                    Dinheiro
+                </option>
+
+            </select>
+
+            <button
+                type="button"
+                id="finalizarPedido">
+
+                Finalizar Pedido
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- RODAPÉ -->
+    <!-- ========================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Casa do Hambúrguer
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,408 @@
+/* ================================= */
+/* RESET GERAL */
+/* ================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ================================= */
+/* BODY */
+/* ================================= */
+
+body{
+    background:#111;
+    color:#fff;
+    min-height:100vh;
+}
+
+/* ================================= */
+/* HEADER */
+/* ================================= */
+
+header{
+    background:#000;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:999;
+    border-bottom:3px solid #ffb300;
+}
+
+/* LOGO */
+
+.logo h1{
+    color:#ffb300;
+    font-size:2rem;
+}
+
+.logo p{
+    color:#ddd;
+    font-size:0.9rem;
+}
+
+/* BOTÃO CARRINHO */
+
+#btnCarrinho{
+    background:#ffb300;
+    color:#000;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+#btnCarrinho:hover{
+    transform:scale(1.05);
+}
+
+/* CONTADOR */
+
+#contadorCarrinho{
+    background:red;
+    color:white;
+    padding:3px 8px;
+    border-radius:50%;
+    margin-left:5px;
+}
+
+/* ================================= */
+/* BANNER */
+/* ================================= */
+
+.banner{
+    background:
+    linear-gradient(
+    rgba(0,0,0,.7),
+    rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1568901346375-23c9450c58cd");
+
+    background-size:cover;
+    background-position:center;
+
+    min-height:450px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.banner-texto{
+    max-width:700px;
+    padding:20px;
+}
+
+.banner-texto h2{
+    font-size:3rem;
+    color:#ffb300;
+}
+
+.banner-texto p{
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+/* ================================= */
+/* CARDÁPIO */
+/* ================================= */
+
+.cardapio{
+    padding:50px 20px;
+}
+
+.cardapio h2{
+    text-align:center;
+    color:#ffb300;
+    margin-bottom:40px;
+    font-size:2.5rem;
+}
+
+/* GRID PRODUTOS */
+
+.produtos{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+}
+
+/* CARD */
+
+.produto{
+    background:#1b1b1b;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.3s;
+    box-shadow:0 0 15px rgba(0,0,0,.4);
+}
+
+.produto:hover{
+    transform:translateY(-10px);
+}
+
+/* IMAGEM */
+
+.produto img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+/* TÍTULO */
+
+.produto h3{
+    padding:15px;
+    color:#ffb300;
+}
+
+/* DESCRIÇÃO */
+
+.produto p{
+    padding:0 15px;
+    color:#ddd;
+    min-height:60px;
+}
+
+/* PREÇO */
+
+.produto span{
+    display:block;
+    padding:15px;
+    font-size:1.2rem;
+    font-weight:bold;
+    color:#00ff7f;
+}
+
+/* BOTÃO */
+
+.produto button{
+    width:90%;
+    margin:0 auto 20px;
+
+    display:block;
+
+    border:none;
+
+    background:#ffb300;
+
+    color:#000;
+
+    font-weight:bold;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.produto button:hover{
+    background:#ffc933;
+}
+
+/* ================================= */
+/* MODAL */
+/* ================================= */
+
+.modal{
+    display:none;
+
+    position:fixed;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.8);
+
+    z-index:9999;
+}
+
+/* CONTEÚDO */
+
+.modal-content{
+
+    background:#1b1b1b;
+
+    width:90%;
+    max-width:600px;
+
+    margin:50px auto;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    color:white;
+}
+
+/* FECHAR */
+
+#fecharModal{
+    float:right;
+    font-size:35px;
+    cursor:pointer;
+}
+
+/* ITENS */
+
+#itensCarrinho{
+    margin-top:20px;
+}
+
+.itemCarrinho{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+    border-bottom:1px solid #333;
+    padding-bottom:10px;
+}
+
+/* TOTAL */
+
+#totalPedido{
+    margin-top:20px;
+    color:#00ff7f;
+}
+
+/* ================================= */
+/* FORMULÁRIO */
+/* ================================= */
+
+.pedido{
+    padding:50px 20px;
+}
+
+.pedido h2{
+    text-align:center;
+    color:#ffb300;
+    margin-bottom:30px;
+}
+
+#formPedido{
+    max-width:700px;
+    margin:auto;
+}
+
+/* CAMPOS */
+
+#formPedido input,
+#formPedido select{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:1rem;
+}
+
+/* BOTÃO FINALIZAR */
+
+#finalizarPedido{
+
+    width:100%;
+
+    padding:18px;
+
+    background:#00c853;
+
+    border:none;
+
+    border-radius:10px;
+
+    color:white;
+
+    font-size:1.1rem;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#finalizarPedido:hover{
+    background:#00e676;
+}
+
+/* ================================= */
+/* FOOTER */
+/* ================================= */
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+    border-top:3px solid #ffb300;
+}
+
+/* ================================= */
+/* RESPONSIVO TABLET */
+/* ================================= */
+
+@media(max-width:768px){
+
+    .banner-texto h2{
+        font-size:2rem;
+    }
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+}
+
+/* ================================= */
+/* RESPONSIVO CELULAR */
+/* ================================= */
+
+@media(max-width:480px){
+
+    .logo h1{
+        font-size:1.5rem;
+    }
+
+    .cardapio h2{
+        font-size:2rem;
+    }
+
+    .banner{
+        min-height:350px;
+    }
+
+    .banner-texto h2{
+        font-size:1.7rem;
+    }
+
+    .banner-texto p{
+        font-size:1rem;
+    }
+
+    .produto img{
+        height:200px;
+    }
+
+}
